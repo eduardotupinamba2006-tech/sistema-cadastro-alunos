@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <title>Sistema de Cadastro de Alunos</title>
+</head>
+<body>
+  <h1>Sistema de Cadastro de Alunos</h1>
+
+  <section id="cadastro">
+    <h2>Cadastro dos 5 alunos</h2>
+    <div id="camposAlunos"></div>
+    <button id="btnCadastrar">Cadastrar</button>
+  </section>
+
+  <section id="menu" hidden>
+    <h2>Menu</h2>
+    <button id="btnListar">1 - Listar todos os alunos</button>
+    <button id="btnAprovados">2 - Mostrar aprovados</button>
+    <button id="btnReprovados">3 - Mostrar reprovados</button>
+    <br><br>
+    <input type="text" id="inputBusca" placeholder="Nome do aluno">
+    <button id="btnProcurar">4 - Procurar aluno pelo nome</button>
+    <br><br>
+    <button id="btnEncerrar">5 - Encerrar</button>
+  </section>
+
+  <h2>Resultado</h2>
+  <pre id="saida"></pre>
+  <button id="btnReiniciar" hidden>Reiniciar sistema</button>
+
+  <script src="script.js"></script>
+</body>
+</html>
